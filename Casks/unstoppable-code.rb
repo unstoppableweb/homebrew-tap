@@ -1,9 +1,9 @@
 cask "unstoppable-code" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.27.0"
-  sha256 arm:   "11fbb762cda8d71fd3c5460646103e1b10c513d698ba062d68b5a78c4d6f9a90",
-         intel: "1bd48c34972cba01e935897f8fb0cfe694ca873969761ade82405919be9d03db"
+  version "1.28.1"
+  sha256 arm:   "65a3919f814363fe32cdd865fbc60a7625d491c549e3f96b9081c8db221fe452",
+         intel: "91bf72881fc0b7ead259c6a8238a30fa6ca476b64f506e553a9638a5bd60bc5a"
 
   url "https://releases.unstoppable.ai/desktop/unstoppable-code/#{version}/unstoppable-code-#{version}-mac-#{arch}.dmg"
   name "Unstoppable Code"
